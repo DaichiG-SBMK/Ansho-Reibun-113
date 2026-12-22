@@ -1,15 +1,15 @@
 id,jp,model,alts
 1,ƒWƒ€‚Í‚Å‚«‚é‚¾‚¯‘¬‚­‰j‚¢‚¾D,Jim swam as fast as possible.,Jim swam as fast as he could.
 2,”Þ‚ÍŠwŽÒ‚Æ‚¢‚¤‚æ‚è‚Í‚Þ‚µ‚ëƒeƒŒƒrƒ^ƒŒƒ“ƒg‚¾D,He is not so much a scholar as a TV personality.,He is a TV personality rather than a scholar.|He is more of a TV personality than a scholar.
-3,50 l‚à‚Ì¶“k‚ª‚»‚ÌŒv‰æ‚ÉŽ^¬‚µ‚½D,As many as fifty students agreed to the plan.,
-4,’n‹…‚Ì‹C‰·‚ÍC–ˆ”N‚Ü‚·‚Ü‚·ã¸‚µ‚Ä‚¢‚éD,The global temperature is getting higher and higher every year.,
-5,‚‚­“o‚ê‚Î“o‚é‚Ù‚Ç‚Ü‚·‚Ü‚·Š¦‚­‚È‚éD,"The higher we go up, the colder it becomes.",
-6,”Þ‚É‚ÍŒ‡“_‚ª‚ ‚é‚©‚çC‚©‚¦‚Á‚Ä‚æ‚¯‚¢‚ÉŽ„‚Í”Þ‚ªD‚«‚¾D,I like him all the better for his faults.,I like him all the better because he has faults.
-7,ƒWƒ€‚ÍŽ„‚ÉC‚½‚Á‚½‚Ì10ƒhƒ‹‚µ‚©•Ô‚µ‚Ä‚­‚ê‚È‚©‚Á‚½Dy”äŠr‹‰z,Jim paid me back no more than 10 dollars.,10=>ten
-8,ƒWƒ€‚ÍŽ„‚É10ƒhƒ‹‚à•Ô‚µ‚Ä‚­‚ê‚½Dy”äŠr‹‰z,Jim paid me back no less than 10 dollars.,10=>ten
-9,ƒWƒ€‚ªŽ„‚É•Ô‚µ‚½‚Ì‚Í‚¹‚¢‚º‚¢10ƒhƒ‹‚¾Dy”äŠr‹‰z,Jim paid me back not more than 10 dollars.,10=>ten
-10,ƒWƒ€‚ªŽ„‚É•Ô‚µ‚½‚Ì‚Í­‚È‚­‚Æ‚à10 ƒhƒ‹‚¾Dy”äŠr‹‰z,Jim paid me back not less than 10 dollars.,10=>ten
+3,50 l‚à‚Ì¶“k‚ª‚»‚ÌŒv‰æ‚ÉŽ^¬‚µ‚½D,As many as fifty students agreed to the plan.,fifty=>50
+4,’n‹…‚Ì‹C‰·‚ÍC–ˆ”N‚Ü‚·‚Ü‚·ã¸‚µ‚Ä‚¢‚éD,The global temperature is getting higher and higher every year.,getting=>becoming|getting=>rising
+5,‚‚­“o‚ê‚Î“o‚é‚Ù‚Ç‚Ü‚·‚Ü‚·Š¦‚­‚È‚éD,"The higher we go up, the colder it becomes.",we=>you|go up=>climb|becomes=>gets
+6,”Þ‚É‚ÍŒ‡“_‚ª‚ ‚é‚©‚çC‚©‚¦‚Á‚Ä‚æ‚¯‚¢‚ÉŽ„‚Í”Þ‚ªD‚«‚¾D,I like him all the better for his faults.,I like him all the better because he has faults.|better=>more
+7,ƒWƒ€‚ÍŽ„‚ÉC‚½‚Á‚½‚Ì10ƒhƒ‹‚µ‚©•Ô‚µ‚Ä‚­‚ê‚È‚©‚Á‚½Dy”äŠr‹‰z,Jim paid me back no more than 10 dollars.,10=>ten|Jim paid back no more than 10 dollars to me.
+8,ƒWƒ€‚ÍŽ„‚É10ƒhƒ‹‚à•Ô‚µ‚Ä‚­‚ê‚½Dy”äŠr‹‰z,Jim paid me back no less than 10 dollars.,10=>ten|Jim paid back no less than 10 dollars to me.
+9,ƒWƒ€‚ªŽ„‚É•Ô‚µ‚½‚Ì‚Í‚¹‚¢‚º‚¢10ƒhƒ‹‚¾Dy”äŠr‹‰z,Jim paid me back not more than 10 dollars.,10=>ten|Jim paid back not more than 10 dollars to me.
+10,ƒWƒ€‚ªŽ„‚É•Ô‚µ‚½‚Ì‚Í­‚È‚­‚Æ‚à10 ƒhƒ‹‚¾Dy”äŠr‹‰z,Jim paid me back not less than 10 dollars.,10=>ten||Jim paid back not less than 10 dollars to me.
 11,”n‚ª‹›‚Å‚È‚¢‚æ‚¤‚ÉCƒNƒWƒ‰‚Í‹›‚Å‚Í‚È‚¢Dy”äŠr‹‰ziƒNƒWƒ‰‚ª‹›‚Å‚È‚¢‚Ì‚Í”n‚ª‹›‚Å‚È‚¢‚Ì‚Æ“¯‚¶‚¾Dj,A whale is no more a fish than a horse is.,a horse is=>a horse is a fish|A whale is not a fish any more than a horse is.
 12,ƒNƒWƒ‰‚Í”n‚Æ“¯—lšM“û“®•¨‚Å‚ ‚éDy”äŠr‹‰ziƒNƒWƒ‰‚ªšM“û“®•¨‚È‚Ì‚Í”n‚ªšM“û“®•¨‚È‚Ì‚Æ“¯‚¶‚Å‚ ‚éDj,A whale is no less a mammal than a horse is.,a horse is=>a horse is a mammal
-13,Ž„‚Í‚¹‚¢‚º‚¢50ƒhƒ‹‚µ‚©o‚¹‚È‚¢DyÅã‹‰z,I can pay fifty dollars at most.,at most=>at the most
-14,‚»‚ê‚Í­‚È‚­‚Æ‚à50ƒhƒ‹‚Í‚·‚éDyÅã‹‰z,It costs at least fifty dollars.,
+13,Ž„‚Í‚¹‚¢‚º‚¢50ƒhƒ‹‚µ‚©o‚¹‚È‚¢DyÅã‹‰z,I can pay fifty dollars at most.,at most=>at the most|fifty=>50
+14,‚»‚ê‚Í­‚È‚­‚Æ‚à50ƒhƒ‹‚Í‚·‚éDyÅã‹‰z,It costs at least fifty dollars.,fifty=>50
